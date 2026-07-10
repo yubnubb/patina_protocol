@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Patina Protocol — Provenance, layered like patina</title>
+<title>Patina Protocol: Provenance, layered like patina</title>
 <meta name="description" content="The Patina Protocol divides physical artworks into fractional NFT certificates on the XRP Ledger. Learn how the mint pipeline, grid calculator, and on-chain spec work." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -242,7 +242,7 @@
   .btn-ghost{ color:var(--cream); }
   .btn-ghost:hover{ border-color:var(--gold-dim); color:var(--gold); }
 
-  /* hero plate — signature reveal element */
+  /* hero plate - signature reveal element */
   .hero-plate-wrap{ display:flex; flex-direction:column; gap:12px; }
   .hero-plate{
     position:relative;
@@ -505,7 +505,7 @@
       <div>
         <div class="eyebrow">XRP Ledger &middot; Mainnet</div>
         <h1>Provenance, <em>layered</em><br />like patina.</h1>
-        <p class="lede">Patina divides one physical artwork into thousands of individually minted certificates — a single grid, a single ledger, a permanent record of who owns which piece of the work.</p>
+        <p class="lede">Patina divides one physical artwork into thousands of individually minted certificates: a single grid, a single ledger, a permanent record of who owns which piece of the work.</p>
         <div class="cta-row">
           <a href="#pipeline" class="btn btn-primary">See how a cell is minted</a>
           <a href="#onchain" class="btn btn-ghost">Read the on-chain spec</a>
@@ -547,8 +547,8 @@
       <h2>A permanent layer, the way metal earns one.</h2>
       <div class="two-col">
         <div>
-          <p class="intro" style="margin-bottom:20px;">Patina is the surface that forms on aged metal and artwork over time — proof of history that can't be faked or removed. The Patina Protocol is built to be that layer on-chain: permanent, verifiable, and attached to the work forever.</p>
-          <p class="intro" style="margin-bottom:0;">It takes one physical artwork, maps it onto a precise grid, and mints every cell in that grid as its own NFT on the XRP Ledger. Each certificate carries permanent metadata and a unique image, and each one can be owned, held, and resold independently — a single valuable work, made collectively ownable without being physically divided.</p>
+          <p class="intro" style="margin-bottom:20px;">Patina is the surface that forms on aged metal and artwork over time, proof of history that can't be faked or removed. The Patina Protocol is built to be that layer on-chain: permanent, verifiable, and attached to the work forever.</p>
+          <p class="intro" style="margin-bottom:0;">It takes one physical artwork, maps it onto a precise grid, and mints every cell in that grid as its own NFT on the XRP Ledger. Each certificate carries permanent metadata and a unique image, and each one can be owned, held, and resold independently: a single valuable work, made collectively ownable without being physically divided.</p>
         </div>
         <div class="spec-list">
           <div class="row"><span class="k">NETWORK</span><span class="v">XRP Ledger</span></div>
@@ -572,7 +572,7 @@
         <div class="p-step">
           <span class="p-num">STEP 1</span>
           <div class="p-title">Reserve the cell <span class="p-fn">reserveCell()</span></div>
-          <p class="p-desc">A database-level unique constraint locks the cell number before anything touches the blockchain. If two buyers reach for the same cell at once, only one insert succeeds — the other fails instantly, with no wasted transaction.</p>
+          <p class="p-desc">A database-level unique constraint locks the cell number before anything touches the blockchain. If two buyers reach for the same cell at once, only one insert succeeds; the other fails instantly, with no wasted transaction.</p>
         </div>
         <div class="p-step">
           <span class="p-num">STEP 2</span>
@@ -592,12 +592,12 @@
         <div class="p-step">
           <span class="p-num">STEP 5</span>
           <div class="p-title">Create the sell offer <span class="p-fn">createSellOffer()</span></div>
-          <p class="p-desc">An NFTokenCreateOffer lets the buyer accept delivery straight into their own wallet — the protocol never custodies the token.</p>
+          <p class="p-desc">An NFTokenCreateOffer lets the buyer accept delivery straight into their own wallet; the protocol never custodies the token.</p>
         </div>
         <div class="p-step">
           <span class="p-num">STEP 6</span>
           <div class="p-title">Generate the certificate <span class="p-fn">buildCertificateImage()</span></div>
-          <p class="p-desc">A unique typographic certificate is rendered server-side for this cell alone — its position, its edition, its owner.</p>
+          <p class="p-desc">A unique typographic certificate is rendered server-side for this cell alone: its position, its edition, its owner.</p>
         </div>
         <div class="p-step">
           <span class="p-num">STEP 7</span>
@@ -607,7 +607,7 @@
         <div class="p-step">
           <span class="p-num">STEP 8</span>
           <div class="p-title">Confirm the record <span class="p-fn">confirmCell()</span></div>
-          <p class="p-desc">The database entry is updated with every ID the pipeline produced — NFT ID, offer ID, metadata URL, certificate URL — for audit and recovery.</p>
+          <p class="p-desc">The database entry is updated with every ID the pipeline produced (NFT ID, offer ID, metadata URL, certificate URL) for audit and recovery.</p>
         </div>
         <div class="p-step">
           <span class="p-num">STEP 9</span>
@@ -625,8 +625,8 @@
       <h2>A grid that fits the work exactly.</h2>
       <div class="two-col">
         <div>
-          <p class="intro" style="margin-bottom:20px;">Given an artwork's physical dimensions and a target token count, the calculator finds every factor pair of that count and scores each one against the artwork's aspect ratio — then returns the pair that fits closest, with no leftover fraction of a cell.</p>
-          <p class="intro" style="margin-bottom:0;">A <span class="callout-number">36-inch by 24-inch</span> print, tokenized into <span class="callout-number">100,000</span> cells, factors out to an exact <span class="callout-number">400 &times; 250</span> grid — a 3:2 aspect ratio matched perfectly, with every cell the same physical size.</p>
+          <p class="intro" style="margin-bottom:20px;">Given an artwork's physical dimensions and a target token count, the calculator finds every factor pair of that count and scores each one against the artwork's aspect ratio, then returns the pair that fits closest, with no leftover fraction of a cell.</p>
+          <p class="intro" style="margin-bottom:0;">A <span class="callout-number">36-inch by 24-inch</span> print, tokenized into <span class="callout-number">100,000</span> cells, factors out to an exact <span class="callout-number">400 &times; 250</span> grid: a 3:2 aspect ratio matched perfectly, with every cell the same physical size.</p>
         </div>
         <div class="grid-example">
           <svg class="grid-diagram" viewBox="0 0 320 213" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A rectangle in 3 by 2 proportion, subdivided into an even grid of cells">
@@ -649,7 +649,7 @@
               <line x1="0" y1="191.7" x2="320" y2="191.7"/>
             </g>
           </svg>
-          <div class="fig-caption">Illustrative grid — actual output is 400 &times; 250 cells, not to scale.</div>
+          <div class="fig-caption">Illustrative grid: actual output is 400 &times; 250 cells, not to scale.</div>
         </div>
       </div>
     </div>
@@ -672,7 +672,7 @@
           <div class="row"><span class="k">CERTIFICATE</span><span class="v">Unique PNG, archived to Arweave</span></div>
         </div>
         <div>
-          <p style="color:var(--offwhite); font-size:17px; margin-bottom:20px;">Royalties don't rely on a marketplace agreeing to honor them. The 3% transfer fee is read by the ledger on every secondary sale and routed to the issuer automatically — no application-layer enforcement, no way to route around it.</p>
+          <p style="color:var(--offwhite); font-size:17px; margin-bottom:20px;">Royalties don't rely on a marketplace agreeing to honor them. The 3% transfer fee is read by the ledger on every secondary sale and routed to the issuer automatically: no application-layer enforcement, no way to route around it.</p>
           <div style="border:1px solid var(--line); padding:20px 22px; font-family:'DM Mono',monospace; font-size:12.5px; color:var(--offwhite); line-height:1.9;">
             FIRST MAINNET MINT<br/>
             <span style="color:var(--cream);">June 29, 2026 &middot; ledger 105257656</span><br/>
@@ -690,7 +690,7 @@
       <h2>Gold covers what hasn't sold yet.</h2>
       <div class="two-col">
         <div>
-          <p class="intro" style="margin-bottom:0;">In the live gallery, the real artwork sits on a canvas underneath a solid gold mask. Every time a cell sells, the mask is punched through at that exact grid position, revealing the artwork beneath it — permanently, at that one cell. A fine mesh grid stays drawn on top so the boundaries stay legible as the piece fills in. The panel at the top of this page borrows the same idea: gold cells fading to reveal what's underneath, cell by cell.</p>
+          <p class="intro" style="margin-bottom:0;">In the live gallery, the real artwork sits on a canvas underneath a solid gold mask. Every time a cell sells, the mask is punched through at that exact grid position, revealing the artwork beneath it, permanently, at that one cell. A fine mesh grid stays drawn on top so the boundaries stay legible as the piece fills in. The panel at the top of this page borrows the same idea: gold cells fading to reveal what's underneath, cell by cell.</p>
         </div>
         <div class="spec-list">
           <div class="row"><span class="k">BASE LAYER</span><span class="v">Artwork image, on canvas</span></div>
@@ -731,7 +731,7 @@
           </div>
         </div>
       </div>
-      <p style="color:var(--offwhite); font-size:16px; margin-top:26px; max-width:60ch;">Illiqua is the first product built on the Patina Protocol — the intent is for it not to be the last. Any marketplace, charity, or institution should eventually be able to tokenize a physical work through the same pipeline.</p>
+      <p style="color:var(--offwhite); font-size:16px; margin-top:26px; max-width:60ch;">Illiqua is the first product built on the Patina Protocol; the intent is for it not to be the last. Any marketplace, charity, or institution should eventually be able to tokenize a physical work through the same pipeline.</p>
     </div>
   </section>
 
@@ -743,14 +743,14 @@
         <div class="cert-eyebrow">Issued By</div>
         <div class="cert-name">Your Name Here</div>
         <div class="cert-role">Creator, Patina Protocol</div>
-        <p class="cert-bio">Replace this paragraph with a short bio — who you are, why you built Patina, and what drew you to tokenized provenance. Two or three sentences is plenty.</p>
+        <p class="cert-bio">Replace this paragraph with a short bio: who you are, why you built Patina, and what drew you to tokenized provenance. Two or three sentences is plenty.</p>
         <div class="cert-links">
           <a href="#">Email</a>
           <a href="#">X / Twitter</a>
           <a href="#">GitHub</a>
         </div>
       </div>
-      <div class="cert-note">Placeholder — swap in your real name, bio, and links.</div>
+      <div class="cert-note">Placeholder: swap in your real name, bio, and links.</div>
     </div>
   </section>
 
@@ -812,7 +812,7 @@
     if (el) navObserver.observe(el);
   });
 
-  // Hero cell-grid — signature reveal animation
+  // Hero cell-grid - signature reveal animation
   (function(){
     const grid = document.getElementById('heroCellGrid');
     const cols = 18, rows = 9, total = cols * rows;
@@ -827,7 +827,7 @@
       cells.push(c);
     }
 
-    // Reveal roughly 16% of cells at random, staggered — majority stays gold (unminted)
+    // Reveal roughly 16% of cells at random, staggered - majority stays gold (unminted)
     const revealCount = Math.round(total * 0.16);
     const indices = [...Array(total).keys()];
     for (let i = indices.length - 1; i > 0; i--) {
